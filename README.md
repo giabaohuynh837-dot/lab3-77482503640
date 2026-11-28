@@ -1,5 +1,4 @@
 # Lab 3 - Huynh Gia Bao - 77482503640 - repo bo nhan
-# Bộ nhân mul16 – Huynh Gia Bao, 77482503640
 
 Repo `lab3-<MSSV>`: Lab 3, sau đó dùng tiếp cho các lab bộ nhân. Đặc tả: `doc/dac-ta.md`.
 
